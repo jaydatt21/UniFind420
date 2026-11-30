@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS campus_portal
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
+
+USE campus_portal;
+
+CREATE TABLE IF NOT EXISTS items (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    item_name VARCHAR(100) NOT NULL,
+    status VARCHAR(20) NOT NULL,
+    location VARCHAR(100) NOT NULL,
+    contact VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
